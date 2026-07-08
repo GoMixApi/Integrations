@@ -1,0 +1,4 @@
+# Dify Model Provider Configuration
+provider: openai
+api_base: https://api.gomixapi.com/v1
+api_key: sk-your-key-here

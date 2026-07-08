@@ -1,0 +1,8 @@
+{
+  "providers": {
+    "gomixapi": {
+      "base_url": "https://api.gomixapi.com/v1",
+      "api_key": "sk-your-key-here"
+    }
+  }
+}
